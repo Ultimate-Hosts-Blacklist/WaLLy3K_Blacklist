@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-01T21:16:14.273398",
-    "end_epoch": 1796159774.273398,
+    "end_datetime": "2026-12-03T05:50:39.048933",
+    "end_epoch": 1796277039.048933,
     "issue_link": null,
     "link": "https://v.firebog.net/hosts/static/w3kbl.txt",
     "name": "WaLLy3K_Blacklist",
