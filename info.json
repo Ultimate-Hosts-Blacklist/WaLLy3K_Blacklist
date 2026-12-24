@@ -1,19 +1,19 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 2,
     "end_datetime": "2026-12-23T18:16:27.369711",
     "end_epoch": 1798049787.369711,
     "issue_link": null,
     "link": "https://v.firebog.net/hosts/static/w3kbl.txt",
     "name": "WaLLy3K_Blacklist",
-    "previous_end_datetime": "2026-12-22T18:24:18.984698",
-    "previous_end_epoch": 1797963858.984698,
-    "previous_start_datetime": "2026-12-22T18:07:09.446989",
-    "previous_start_epoch": 1797962829.446989,
+    "previous_end_datetime": "2026-12-23T18:16:27.369711",
+    "previous_end_epoch": 1798049787.369711,
+    "previous_start_datetime": "2026-12-23T18:03:27.988515",
+    "previous_start_epoch": 1798049007.988515,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://v.firebog.net/hosts/static/w3kbl.txt",
-    "start_datetime": "2026-12-23T18:03:27.988515",
-    "start_epoch": 1798049007.988515
+    "start_datetime": "2026-12-24T12:54:13.496881",
+    "start_epoch": 1798116853.496881
 }
