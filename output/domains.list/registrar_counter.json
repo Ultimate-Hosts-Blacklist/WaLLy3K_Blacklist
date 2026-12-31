@@ -1,22 +1,20 @@
 {
     "counter": {
-        "Amazon Registrar, Inc.": 2,
         "CARNET": 2,
         "Gandi SAS": 2,
-        "GoDaddy.com, LLC": 12,
+        "GoDaddy.com, LLC": 10,
         "Hostopia Canada Corp": 2,
         "MarkMonitor Inc.": 6,
         "Spaceship, Inc.": 2,
-        "total": 28
+        "total": 24
     },
     "percentage": {
-        "Amazon Registrar, Inc.": 7.142857142857143,
-        "CARNET": 7.142857142857143,
-        "Gandi SAS": 7.142857142857143,
-        "GoDaddy.com, LLC": 42.857142857142854,
-        "Hostopia Canada Corp": 7.142857142857143,
-        "MarkMonitor Inc.": 21.428571428571427,
-        "Spaceship, Inc.": 7.142857142857143,
+        "CARNET": 8.333333333333334,
+        "Gandi SAS": 8.333333333333334,
+        "GoDaddy.com, LLC": 41.666666666666664,
+        "Hostopia Canada Corp": 8.333333333333334,
+        "MarkMonitor Inc.": 25.0,
+        "Spaceship, Inc.": 8.333333333333334,
         "total": 99.99999999999999
     }
 }
